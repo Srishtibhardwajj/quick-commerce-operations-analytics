@@ -1,0 +1,48 @@
+{
+  "area": [
+    {
+      "group": "Gurugram",
+      "total": 72,
+      "events": 36,
+      "rate": 50
+    },
+    {
+      "group": "Delhi",
+      "total": 71,
+      "events": 31,
+      "rate": 43.66
+    },
+    {
+      "group": "Noida",
+      "total": 73,
+      "events": 0,
+      "rate": 0
+    }
+  ],
+  "category": [
+    {
+      "group": "Dairy",
+      "total": 60,
+      "events": 11,
+      "rate": 18.33
+    },
+    {
+      "group": "Personal Care",
+      "total": 60,
+      "events": 9,
+      "rate": 15
+    },
+    {
+      "group": "Snacks",
+      "total": 60,
+      "events": 3,
+      "rate": 5
+    },
+    {
+      "group": "Grocery",
+      "total": 60,
+      "events": 1,
+      "rate": 1.67
+    }
+  ]
+}
